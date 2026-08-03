@@ -1,0 +1,7 @@
+[package]
+name = "nexus-orderbook"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nexus-core = { path = "../core" }

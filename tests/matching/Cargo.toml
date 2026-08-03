@@ -1,0 +1,10 @@
+[package]
+name = "matching-integration"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nexus-core = { path = "../../crates/core" }
+nexus-risk = { path = "../../crates/risk" }
+nexus-orderbook = { path = "../../crates/orderbook" }
+nexus-marketdata = { path = "../../crates/marketdata" }
